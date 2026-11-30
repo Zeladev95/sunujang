@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1791575348141,
+      "tag": "0000_harden_function_permissions",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1791576386292,
+      "tag": "0001_allow_admin_role_cascade_on_user_delete",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795221003054,
+      "tag": "0002_security_hardening_school_scope",
+      "breakpoints": true
+    }
+  ]
+}

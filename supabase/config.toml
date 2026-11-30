@@ -1,0 +1,4 @@
+project_id = "lucnkiouqnatydgjknzg"
+
+[functions.delete-user]
+verify_jwt = false
